@@ -1,0 +1,5 @@
+C:\Users\Dima\source\repos\SamokatDeliverySystem\SamokatDeliverySystem\obj\Debug\net8.0\SamokatDeliverySystem.csproj.AssemblyReference.cache
+C:\Users\Dima\source\repos\SamokatDeliverySystem\SamokatDeliverySystem\obj\Debug\net8.0\SamokatDeliverySystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dima\source\repos\SamokatDeliverySystem\SamokatDeliverySystem\obj\Debug\net8.0\SamokatDeliverySystem.AssemblyInfoInputs.cache
+C:\Users\Dima\source\repos\SamokatDeliverySystem\SamokatDeliverySystem\obj\Debug\net8.0\SamokatDeliverySystem.AssemblyInfo.cs
+C:\Users\Dima\source\repos\SamokatDeliverySystem\SamokatDeliverySystem\obj\Debug\net8.0\SamokatDeliverySystem.csproj.CoreCompileInputs.cache

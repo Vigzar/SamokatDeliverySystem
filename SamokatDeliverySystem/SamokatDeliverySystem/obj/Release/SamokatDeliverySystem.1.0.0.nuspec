@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>SamokatDeliverySystem</id>
+    <version>1.0.0</version>
+    <authors>SamokatDeliverySystem</authors>
+    <description>Package Description</description>
+    <repository type="git" />
+    <dependencies>
+      <group targetFramework="net8.0">
+        <dependency id="CsvHelper" version="33.1.0" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+    <contentFiles>
+      <files include="any/net8.0/Data/menu.csv" buildAction="Content" />
+      <files include="any/net8.0/Data/restaurants.csv" buildAction="Content" />
+    </contentFiles>
+  </metadata>
+  <files>
+    <file src="C:\Users\Dima\source\repos\SamokatDeliverySystem\SamokatDeliverySystem\bin\Release\net8.0\SamokatDeliverySystem.runtimeconfig.json" target="lib\net8.0\SamokatDeliverySystem.runtimeconfig.json" />
+    <file src="C:\Users\Dima\source\repos\SamokatDeliverySystem\SamokatDeliverySystem\bin\Release\net8.0\SamokatDeliverySystem.dll" target="lib\net8.0\SamokatDeliverySystem.dll" />
+    <file src="C:\Users\Dima\source\repos\SamokatDeliverySystem\SamokatDeliverySystem\Data\menu.csv" target="content\Data\menu.csv" />
+    <file src="C:\Users\Dima\source\repos\SamokatDeliverySystem\SamokatDeliverySystem\Data\menu.csv" target="contentFiles\any\net8.0\Data\menu.csv" />
+    <file src="C:\Users\Dima\source\repos\SamokatDeliverySystem\SamokatDeliverySystem\Data\restaurants.csv" target="content\Data\restaurants.csv" />
+    <file src="C:\Users\Dima\source\repos\SamokatDeliverySystem\SamokatDeliverySystem\Data\restaurants.csv" target="contentFiles\any\net8.0\Data\restaurants.csv" />
+  </files>
+</package>
